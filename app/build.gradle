@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.gtaguniversal.inspired'
+ compileSdk 35
+ defaultConfig { applicationId 'com.gtaguniversal.inspired'; minSdk 29; targetSdk 32; versionCode 1; versionName '1.0.0' }
+}
